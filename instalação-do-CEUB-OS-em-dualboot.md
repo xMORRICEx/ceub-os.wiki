@@ -100,7 +100,7 @@ height="350">
 Deve ser criado duas partições uma ROOT configurada como "/" e outra para ser reconhecida pela BIOS para que o computador inicie o sistema, essa segunda partição é chamada de "/BOOT" em alguns casos "/BOOT.efi". Neste momento deve tomar muito cuidado para não fazer nada errado para que não perca nenhum arquivo do seu HD.
 
 
-**REDIMENCIONAMENTO DO DISCO**
+**REDIMENSIONAMENTO DO DISCO**
 
 1. Selecione a partição com o maior espaço disponivel;
 2. Clique em "Editar";
